@@ -3,9 +3,9 @@ Voor mijn WCAG Audit, heb ik ervoor gekozen om de website van O'Reilly te testen
 
 Eerst heb ik een Lighthouse test uitgevoerd. Hierbij kwam al snel de conclusie uit dat O'Reilly het eigenlijk erg goed doet, en dat er niet heel veel op te merken valt. De resultaten zijn als volgt:
 
-![image](https://github.com/Robin1224/nextjs-crossmarx-accessible-website/assets/81151231/0926828f-c4f8-4ee3-b473-767aef3cd6f3)
+![image](https://github.com/Robin1224/all-human-wcag-audit-2023/assets/81151231/9c20a7b0-5b9f-460a-91ab-1f04a12456d5)
 
-![image](https://github.com/Robin1224/nextjs-crossmarx-accessible-website/assets/81151231/8c303126-0f66-408c-918b-597eb8b16c95)
+![image](https://github.com/Robin1224/all-human-wcag-audit-2023/assets/81151231/975f2923-00ad-4f32-9e86-90390e1778d9)
 
 
 ## Negatief
